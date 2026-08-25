@@ -80,14 +80,27 @@ The dev server runs on `http://localhost:5173` by default.
 
 ## Deployment
 
-The site is configured for static deployment with `base: './'` in `vite.config.js`, making it compatible with:
+The site is configured for static deployment and includes a `vercel.json` configuration file.
 
-- **GitHub Pages**
-- **Netlify**
-- **Vercel**
-- **Any static host**
+### Deploy to Vercel
 
-After running `npm run build`, deploy the `dist/` folder.
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/CryptoDungeonMaster/grok-bot-plays-pokemon)
+
+Or manually:
+1. Push to GitHub
+2. Import project in Vercel
+3. Framework preset: Vite
+4. Build command: `npm run build`
+5. Output directory: `dist`
+
+The `vercel.json` file handles SPA routing automatically.
+
+### Other Platforms
+
+Also compatible with:
+- **GitHub Pages** (set `base: './'` in `vite.config.js`)
+- **Netlify** (add `_redirects` file: `/* /index.html 200`)
+- **Any static host** (serve the `dist/` folder)
 
 ## Legal
 
