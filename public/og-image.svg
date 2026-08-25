@@ -1,0 +1,48 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <rect width="1200" height="630" fill="url(#gradient)"/>
+  
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="1200" y2="630">
+      <stop offset="0%" stop-color="#0f380f" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Decorative grid pattern -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <rect width="40" height="40" fill="none" stroke="#4a7c3b" stroke-width="0.5" opacity="0.1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  
+  <!-- Game Boy screen inspired shape -->
+  <rect x="100" y="150" width="400" height="330" rx="20" fill="#1a1a1a" stroke="#4a7c3b" stroke-width="3"/>
+  <rect x="130" y="180" width="340" height="240" rx="8" fill="#0f380f" stroke="#4a7c3b" stroke-width="2"/>
+  
+  <!-- Screen content: Route marker -->
+  <text x="300" y="280" font-family="monospace" font-size="28" fill="#f7ae3d" text-anchor="middle">¼ ROUTE 1 ¼</text>
+  <text x="300" y="320" font-family="monospace" font-size="16" fill="#4a7c3b" text-anchor="middle">BADGES: 0/8</text>
+  
+  <!-- Grass decoration -->
+  <text x="150" y="400" font-size="20" fill="#4a7c3b" opacity="0.4">²</text>
+  <text x="200" y="410" font-size="20" fill="#4a7c3b" opacity="0.4">²</text>
+  <text x="250" y="405" font-size="20" fill="#4a7c3b" opacity="0.4">²</text>
+  <text x="300" y="400" font-size="20" fill="#4a7c3b" opacity="0.4">²</text>
+  <text x="350" y="410" font-size="20" fill="#4a7c3b" opacity="0.4">²</text>
+  <text x="400" y="405" font-size="20" fill="#4a7c3b" opacity="0.4">²</text>
+  <text x="450" y="400" font-size="20" fill="#4a7c3b" opacity="0.4">²</text>
+  
+  <!-- D-Pad and buttons -->
+  <circle cx="200" cy="500" r="30" fill="#2a2a2a" stroke="#4a7c3b" stroke-width="2"/>
+  <circle cx="400" cy="500" r="25" fill="#a84848" stroke="#666" stroke-width="2"/>
+  
+  <!-- Title -->
+  <text x="600" y="250" font-family="serif" font-size="72" font-weight="900" fill="#f7ae3d">GROK BOT</text>
+  <text x="600" y="330" font-family="serif" font-size="72" font-weight="900" fill="#ffffff">PLAYS</text>
+  <text x="600" y="410" font-family="serif" font-size="72" font-weight="900" fill="#ffffff">POKEMON</text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="470" font-family="monospace" font-size="24" fill="#4a7c3b">One AI. One Game Boy.</text>
+  <text x="600" y="510" font-family="monospace" font-size="24" fill="#4a7c3b">One button at a time.</text>
+</svg>
